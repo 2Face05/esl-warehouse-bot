@@ -10,7 +10,8 @@ from telegram.ext import ApplicationBuilder, CommandHandler, MessageHandler, fil
 # =========================
 # CONFIG
 # =========================
-BOT_TOKEN = "PASTE_YOUR_BOT_TOKEN_HERE"
+import os
+BOT_TOKEN = os.getenv("BOT_TOKEN")
 
 WAREHOUSES = ["Alpha", "Beta", "Gamma", "Lambda", "IFE 1", "IFE 2"]
 
